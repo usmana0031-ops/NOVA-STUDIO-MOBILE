@@ -135,7 +135,7 @@ private fun VideoPreview(uri: Uri) {
         onDispose { player.release() }
     }
     AndroidView(
-        Modifier.fillMaxSize(),
+        modifier = Modifier.fillMaxSize(),
         factory = { ctx ->
             PlayerView(ctx).apply {
                 this.player = player
